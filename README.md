@@ -83,19 +83,6 @@ Hey there, I'm Pranav Raj 👋
 
 ---
 
-## 📊 GitHub Stats
-
-
-
-
-  
-    
-  
-
-
-
-
----
 
 
 
